@@ -136,8 +136,10 @@ dialog button{position:absolute;right:14px;bottom:10px;min-height:44px;padding:8
 .taraf p{grid-column:1/-1;color:#b9adbb}
 
 footer{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:center;background:#0d0a11;color:#cfc4d0;padding:22px var(--yan);font-size:17px}
-footer a{display:flex;align-items:center;min-height:44px}
+footer a{display:flex;align-items:center;min-height:44px}footer p a{display:inline}
 
+a.yakinda{text-decoration:none;transition:transform .2s,filter .2s}a.yakinda:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.kg-kareler .son{padding-top:0}.kg-kareler .git{margin-top:0;color:#f1eaf0}.kg-kareler .git:hover{color:#15101a}
 /* sayfalar arası bağlantı */
 .git{display:inline-flex;align-items:center;min-height:52px;margin-top:clamp(24px,3vw,44px);padding:10px 24px;border:2px solid currentColor;border-radius:4px;font:800 22px/1.1 Alegreya,Georgia,serif;text-decoration:none;transition:background .2s,color .2s}
 .git:hover{background:var(--yazi);color:var(--koyu)}
