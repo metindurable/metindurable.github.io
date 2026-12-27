@@ -103,11 +103,11 @@
   if (hareket) sec('[data-kar]').forEach(kar);
 
   // ---------------------------------------------------------------- oyun karesine tıklayınca büyür
-  const buyuk = document.getElementById('buyuk'), resim = buyuk.querySelector('img'), yazi = buyuk.querySelector('p');
+  const buyuk = document.getElementById('buyuk'), resim = buyuk?.querySelector('img'), yazi = buyuk?.querySelector('p');
   for (const d of sec('.izgara button')) d.addEventListener('click', () => {
     const k = d.querySelector('img');
     resim.src = k.src; resim.alt = k.alt; yazi.textContent = d.querySelector('span').textContent;
     buyuk.showModal();
   });
-  buyuk.addEventListener('click', e => { if (e.target === buyuk || e.target.tagName === 'BUTTON') buyuk.close(); });
+  buyuk?.addEventListener('click', e => { if (e.target === buyuk || e.target.tagName === 'BUTTON') buyuk.close(); });
 }
